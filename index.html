@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071326">
+<meta name="theme-color" content="#090b10">
 <title>STUDY ORBIT 🐼 • Study Bee</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
- background:#0b0d12;color:#f8fafc;
+ background:#090b10;color:#e6edf7;
  height:100vh;width:100vw;overflow:hidden;
  display:flex;flex-direction:column;
 }
@@ -17,8 +17,8 @@ body{
 /* SPLASH */
 .splash{
  position:fixed;inset:0;z-index:999;
- background:radial-gradient(circle at top,#133b7a,#050f21 75%);
- color:#f8fafc;
+ background:radial-gradient(circle at top,#171c2b,#090b10 78%);
+ color:#e6edf7;
  display:flex;flex-direction:column;align-items:center;justify-content:center;
  text-align:center;padding:24px;gap:10px;
  transition:opacity .35s ease;
@@ -26,43 +26,46 @@ body{
 .splash.hide{opacity:0;pointer-events:none}
 .splash-logo{
  width:92px;height:92px;border-radius:50%;
- background:#1e293b;color:#ffffff;
- border:2px solid rgba(245,198,91,.35);
+ background:#141824;color:#e6edf7;
+ border:1px solid rgba(230,237,247,.22);
  display:grid;place-items:center;
- font-size:44px;box-shadow:0 0 0 6px rgba(245,198,91,.18);
+ font-size:44px;box-shadow:0 0 26px rgba(148,163,184,.16);
  margin-bottom:4px;
 }
-.splash h1{font-size:27px;color:#f5c65b;letter-spacing:1.8px;font-weight:900}
-.splash p{font-size:13px;color:#cbd5e1}
+.splash h1{
+ font-size:26px;color:#e6edf7;
+ letter-spacing:1.6px;font-weight:900;
+}
+.splash p{font-size:13px;color:#94a3b8}
 .platform-pill{
  margin-top:2px;
  padding:6px 16px;border-radius:10px;
- background:rgba(245,198,91,.13);
- border:1px solid rgba(245,198,91,.5);
- color:#fde68a;font-size:12px;font-weight:800;letter-spacing:1.2px;
+ background:rgba(230,237,247,.08);
+ border:1px solid rgba(230,237,247,.22);
+ color:#cbd5e1;font-size:12px;font-weight:800;letter-spacing:1.2px;
 }
 .bar-track{
  width:220px;height:5px;border-radius:99px;
- background:rgba(255,255,255,.15);overflow:hidden;margin-top:6px;
+ background:rgba(230,237,247,.12);overflow:hidden;margin-top:6px;
 }
 .bar-fill{
  width:0;height:100%;
- background:linear-gradient(90deg,#22c55e,#f5c65b,#38bdf8);
+ background:linear-gradient(90deg,#cbd5e1,#e6edf7,#60a5fa);
  transition:width 1s ease;
 }
 
-/* CLEAN TOP BAR */
+/* TOP BAR MATCHING TITLE COLOUR */
 .topbar{
  position:relative;z-index:20;
- background:#ffffff;
- border-bottom:1px solid #e2e8f0;
+ background:#0d1017;
+ border-bottom:1px solid rgba(230,237,247,.12);
  padding:10px 14px;
  min-height:58px;
  display:flex;align-items:center;justify-content:space-between;gap:10px;
 }
 .brand-title{
- font-size:15px;font-weight:900;letter-spacing:1.2px;
- color:#0f172a;display:inline-flex;align-items:center;gap:6px;
+ font-size:15px;font-weight:800;letter-spacing:.8px;
+ color:#e6edf7;display:inline-flex;align-items:center;gap:7px;
  text-decoration:none;white-space:nowrap;
 }
 .wa-pill{
@@ -81,7 +84,7 @@ body{
  flex:1;
  width:100%;
  overflow:hidden;
- background:#0b0d12;
+ background:#090b10;
 }
 iframe{
  width:100%;
@@ -103,14 +106,14 @@ iframe{
 </div>
 
 <header class="topbar">
- <a class="brand-title" href="https://study-orbit-eta.vercel.app/">STUDY ORBIT <span>🐼</span></a>
+ <a class="brand-title" href="https://study-orbit-eta.vercel.app/">STUDY ORBIT <span>🐼</span> • Study Bee</a>
  <a class="wa-pill" href="https://whatsapp.com/channel/0029VbDI1imKbYMSc9eV143w" target="_blank" rel="noopener">💬 Join Whatsapp ↗</a>
 </header>
 
 <section class="frame-box">
  <iframe
   src="https://unc-bee.pages.dev/"
-  title="Study Orbit • Study Bee"
+  title="STUDY ORBIT 🐼 • Study Bee"
   allow="fullscreen; autoplay">
  </iframe>
 </section>
