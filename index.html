@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b0d12">
-<title>𝚂𝚃𝚄𝙳𝚈 𝙾𝚁𝙱𝙸𝚃 🐼</title>
+<meta name="theme-color" content="#071326">
+<title>STUDY ORBIT 🐼 • Study Bee</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
@@ -17,7 +17,7 @@ body{
 /* SPLASH */
 .splash{
  position:fixed;inset:0;z-index:999;
- background:radial-gradient(circle at top,#1f2433,#090b10 78%);
+ background:radial-gradient(circle at top,#133b7a,#050f21 75%);
  color:#f8fafc;
  display:flex;flex-direction:column;align-items:center;justify-content:center;
  text-align:center;padding:24px;gap:10px;
@@ -26,49 +26,51 @@ body{
 .splash.hide{opacity:0;pointer-events:none}
 .splash-logo{
  width:92px;height:92px;border-radius:50%;
- background:#161922;color:#f8fafc;border:1px solid rgba(255,255,255,.16);
+ background:#1e293b;color:#ffffff;
+ border:2px solid rgba(245,198,91,.35);
  display:grid;place-items:center;
- font-size:42px;box-shadow:0 0 28px rgba(22,163,74,.25);
+ font-size:44px;box-shadow:0 0 0 6px rgba(245,198,91,.18);
  margin-bottom:4px;
 }
-.splash h1{font-size:26px;color:#f8fafc;letter-spacing:1.5px;font-weight:900}
-.splash p{font-size:13px;color:#94a3b8}
+.splash h1{font-size:27px;color:#f5c65b;letter-spacing:1.8px;font-weight:900}
+.splash p{font-size:13px;color:#cbd5e1}
+.platform-pill{
+ margin-top:2px;
+ padding:6px 16px;border-radius:10px;
+ background:rgba(245,198,91,.13);
+ border:1px solid rgba(245,198,91,.5);
+ color:#fde68a;font-size:12px;font-weight:800;letter-spacing:1.2px;
+}
 .bar-track{
  width:220px;height:5px;border-radius:99px;
- background:rgba(255,255,255,.14);overflow:hidden;margin-top:6px;
+ background:rgba(255,255,255,.15);overflow:hidden;margin-top:6px;
 }
 .bar-fill{
  width:0;height:100%;
- background:linear-gradient(90deg,#22c55e,#38bdf8);
+ background:linear-gradient(90deg,#22c55e,#f5c65b,#38bdf8);
  transition:width 1s ease;
 }
 
-/* TOP BAR */
+/* CLEAN TOP BAR */
 .topbar{
  position:relative;z-index:20;
- background:#111319;
- border-bottom:1px solid rgba(255,255,255,.1);
+ background:#ffffff;
+ border-bottom:1px solid #e2e8f0;
  padding:10px 14px;
  min-height:58px;
  display:flex;align-items:center;justify-content:space-between;gap:10px;
 }
-.brand-wrap{
- display:inline-flex;align-items:center;gap:8px;
- text-decoration:none;color:#f8fafc;
- font-size:15px;font-weight:800;letter-spacing:.6px;
- white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-}
-.brand-panda{
- width:32px;height:32px;border-radius:9px;
- background:#1b1f2b;border:1px solid rgba(255,255,255,.14);
- display:grid;place-items:center;font-size:18px;flex-shrink:0;
+.brand-title{
+ font-size:15px;font-weight:900;letter-spacing:1.2px;
+ color:#0f172a;display:inline-flex;align-items:center;gap:6px;
+ text-decoration:none;white-space:nowrap;
 }
 .wa-pill{
  background:#16a34a;color:#ffffff;text-decoration:none;
- padding:8px 13px;border-radius:999px;
+ padding:8px 14px;border-radius:999px;
  font-size:12px;font-weight:700;
  display:inline-flex;align-items:center;gap:5px;
- box-shadow:0 4px 14px rgba(22,163,74,.28);
+ box-shadow:0 4px 12px rgba(22,163,74,.24);
  white-space:nowrap;flex-shrink:0;
 }
 .wa-pill:hover{background:#15803d}
@@ -94,23 +96,21 @@ iframe{
 
 <div class="splash" id="splash">
  <div class="splash-logo">🐼</div>
- <h1>𝚂𝚃𝚄𝙳𝚈 𝙾𝚁𝙱𝙸𝚃 🐼</h1>
+ <h1>STUDY ORBIT</h1>
  <p>Learn • Practice • Grow</p>
+ <div class="platform-pill">✦ STUDY BEE ✦</div>
  <div class="bar-track"><div class="bar-fill" id="barFill"></div></div>
 </div>
 
 <header class="topbar">
- <a class="brand-wrap" href="#">
-  <span class="brand-panda">🐼</span>
-  <span>𝚂𝚃𝚄𝙳𝚈 𝙾𝚁𝙱𝙸𝚃 🐼</span>
- </a>
- <a class="wa-pill" href="https://whatsapp.com/channel/0029VbDI1imKbYMSc9eV143w" target="_blank" rel="noopener">💬 WhatsApp ↗</a>
+ <a class="brand-title" href="https://study-orbit-eta.vercel.app/">STUDY ORBIT <span>🐼</span></a>
+ <a class="wa-pill" href="https://whatsapp.com/channel/0029VbDI1imKbYMSc9eV143w" target="_blank" rel="noopener">💬 Join Whatsapp ↗</a>
 </header>
 
 <section class="frame-box">
  <iframe
   src="https://unc-bee.pages.dev/"
-  title="𝚂𝚃𝚄𝙳𝚈 𝙾𝚁𝙱𝙸𝚃 🐼"
+  title="Study Orbit • Study Bee"
   allow="fullscreen; autoplay">
  </iframe>
 </section>
